@@ -1,3 +1,5 @@
+[![build](https://github.com/teverett/FirstSteps/actions/workflows/main.yml/badge.svg)](https://github.com/teverett/FirstSteps/actions/workflows/main.yml)
+
 FirstSteps
 ==========
 
